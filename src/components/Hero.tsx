@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { CalendarCheck, MapPin, ShieldCheck } from 'lucide-react';
-import { Button } from './ui/Button';
+import { LaunchingBadge } from './ui/LaunchingBadge';
 import cudagoUserHome from '../../images/cudago-user-home.png';
 
 export const Hero = () => {
@@ -13,6 +13,16 @@ export const Hero = () => {
           transition={{ duration: 0.6 }}
           className="relative z-10"
         >
+          <a
+            href="#launching-soon"
+            className="inline-flex mb-6"
+          >
+            <LaunchingBadge
+              label="Mobile App Launching Soon"
+              className="px-4 py-1.5 bg-secondary-fixed/80 border border-secondary/25 text-primary text-sm hover:bg-secondary-fixed transition-colors"
+            />
+          </a>
+
           <h1 className="text-5xl md:text-7xl font-extrabold text-primary leading-tight mb-6">
             Home services, <br />
             <span className="text-secondary">made local</span>
